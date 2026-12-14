@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "support-desk": {
+      "command": "uv",
+      "args": ["--directory", "/ABSOLUTE/PATH/TO/mcp-server-client-step-by-step", "run", "server.py"]
+    }
+  }
+}

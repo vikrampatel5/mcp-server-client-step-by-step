@@ -1,0 +1,6 @@
+{
+  "A-1042": {"status": "shipped", "eta": "2026-12-16", "carrier": "BlueDart"},
+  "A-1043": {"status": "processing", "eta": "2026-12-19", "carrier": null},
+  "A-1044": {"status": "delivered", "eta": "2026-12-10", "carrier": "Delhivery"},
+  "A-1045": {"status": "cancelled", "eta": null, "carrier": null}
+}
